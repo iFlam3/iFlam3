@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Jose Hernandez</h1>
 
-<h3 align="center">Backend Developer</h3>
+<h3 align="center">Full-Stack AI Engineer</h3>
 
 <p align="center">
   <a href="https://github.com/iFlam3">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Building reliable backends for web applications running in production.
+  Building full-stack products with AI, from the database to deployment.
 </p>
 
 ---
@@ -22,11 +22,11 @@
 
 <img align="right" src="./assets/about.png" alt="About me" width="300" />
 
-**Jose**, here — a Computer Engineering student who maintains the backend of web applications **in production**.
+**Jose**, here — a Full-Stack AI Engineer and Computer Engineering student who maintains web applications **in production**.
 
-I like designing clean APIs, modeling databases that make sense, and keeping services running when real users depend on them.
+I build end-to-end: clean APIs, databases that make sense, interfaces people actually use, and AI wired into the workflow.
 
-Currently I'm learning **Cloud**, **React** and **Linux servers**, while going deeper into **NestJS** and **PostgreSQL**.
+Currently I'm learning **deployment**, mastering **Claude Code** and running **Linux servers**.
 
 My goal is simple: write code that my future self won't hate, and grow into an engineer who builds systems that last.
 
